@@ -10,7 +10,7 @@
     "dev": "vite --port 5220",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --port 5221",
-    "test": "vitest run",
+    "test": "vitest run tests",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
