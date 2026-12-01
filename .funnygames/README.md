@@ -41,3 +41,5 @@ canvas colors outside the garage bounds, so the daily seed can vary.
 
 The shared smoke test runs this gameplay in the same sandbox used by the portal,
 while rejecting missing assets and external or out-of-release runtime requests.
+
+The inherited GitHub Pages deployment remains available through manual workflow dispatch. Automatic default-branch releases use the R2 workflow.
